@@ -9,8 +9,8 @@ Vá em Painel -> Páginas -> Adicionar nova.
 Adicione as páginas: *"PRODUÇÕES", "AÇÕES", "NOTÍCIAS", "AGENDA" e "SOBRE",* todas com letras **MAIÚSCULAS**.
 
 ## Plugins
-### Nomes
-* **Easy Social Icons** por *cybernetikz*
+### Lista
+* [**Easy Social Icons**](https://br.wordpress.org/plugins/easy-social-icons/) por *cybernetikz*
 
 ### Instalando
 Vá em Painel -> Plugins -> Adicionar novo.
