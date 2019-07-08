@@ -15,10 +15,23 @@
 
 4. Agora vá em Painel -> Easy Social Icons -> Add New.
 
-5. Insira o nome da rede, faça upload do ícone, coloque o link para a rede, defina em que ordem o ícone vai aparecer (da esquerda para direita), salve as alterações.
-**Atenção:** Máximo de 3 ícones.
+5. Para inserir as redes:
+    1. **Title:** Insira o nome da rede.
+    2. **Icon:** Faça upload do ícone da rede.
+    3. **URL:** Insira o link para a rede (não esqueça do *http(s)://*).
+    4. **Sort Order:** Defina em que ordem o ícone vai aparecer (da esquerda para direita, 1 para mais a esquerda).
+    5. **Target:** Marque a opção *"Open new window"*.
+    6. **Salvar Alterações:** Salve as alterações.
 
-6. Vá em Painel -> Easy Icons -> Settings & Instructions e defina: *Icon Width = 50px, Icon Height = 50px, Icon Margin = 10px, Icon Display = Horizontally, Icon Alignment = Left* e salve as alterações.
+* **Atenção:** Máximo de 2 redes.
+
+6. Vá em Painel -> Easy Icons -> Settings & Instructions e defina:
+    1. **Icon Width =** 50px.
+    2. **Icon Height =** 50px.
+    3. **Icon Margin =** 10px.
+    4. **Icon Display =** Horizontally.
+    5. **Icon Alignment =** Left.
+    6. **Salve** as alterações.
 
 ## Como personalizar:
 ### Páginas
@@ -28,7 +41,12 @@ Para personalizar o menu precisa ir em Painel -> Aparência -> Menus selecionar 
 Para personalizar, precisa ir em Painel -> Easy Icons -> Settings & Instructions para alterar o estilo dos ícones, já para inserir novos ou apagar vá em Painel -> Easy Social Icons -> All Icons.
 
 ## Desenvolvimento:
-As modificações nas folhas de estilos devem ser feitas em `LabGrim\scss\header.scss`.
+O arquivo referente a estrutura da página está em `LabGrim\index.php`.
+
+O arquivo referente a folhas de estilo(CSS) estão em `LabGrim\scss\header.scss`.
+
+Os arquivos referentes as funções JavaScrip estão em `LabGrim\js\responsiveHeader.js` e `LabGrim\js\sandwichMenu.js`.
+
 As redes sociais fica por conta do plugin *Easy Social Icons*, portanto, não há o que mexer.
 
 ###### *Responsável:* Henrique Artur
