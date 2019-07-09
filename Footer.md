@@ -19,6 +19,8 @@ O arquivo referente a estrutura da página está em `LabGrim\footer.php`.
 
 O arquivo referente a folhas de estilo(CSS) estão em `LabGrim\scss\footer.scss`.
 
+O arquivo referente ao JavaScript está em `LabGrim\js\responsiveFooter.js` que é iniciado em `LabGrim\js\scripts.js`.
+
 A customização do "footer" foi feita com customizer do WordPress e os arquivos se encontram em `LabGrim\customizers\customizer-footer.php`, esse arquivo foi inicializado em `LabGrim\functions.php`.
 
 ###### *Responsável:* Henrique Artur
