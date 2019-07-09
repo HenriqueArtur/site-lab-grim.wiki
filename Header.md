@@ -45,7 +45,7 @@ O arquivo referente a estrutura da página está em `LabGrim\index.php`.
 
 O arquivo referente a folhas de estilo(CSS) estão em `LabGrim\scss\header.scss`.
 
-Os arquivos referentes as funções JavaScrip estão em `LabGrim\js\responsiveHeader.js` e `LabGrim\js\sandwichMenu.js`.
+Os arquivos referentes as funções JavaScrip estão em `LabGrim\js\responsiveHeader.js` e `LabGrim\js\sandwichMenu.js` e são utilizados em `LabGrim\js\scripts.js`. A importação dos arquivos para a página fica em `LabGrim\functions.php`.
 
 As redes sociais fica por conta do plugin *Easy Social Icons*, portanto, não há o que mexer.
 
