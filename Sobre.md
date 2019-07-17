@@ -2,7 +2,9 @@
 ### Página
 1. Primeiramente é preciso ir em Painel -> Páginas -> Adicionar nova e criar uma **nova página** chamada "SOBRE".
 
-### Texto seção "O que é"
+
+## Personalização
+## Texto seção "O que é"
 1. Para adicionar o texto, vá na barra de administrador na página de sobre em Personalizar -> Texto descritivo do projeto
 
 2. Insira o texto referente à seção.
