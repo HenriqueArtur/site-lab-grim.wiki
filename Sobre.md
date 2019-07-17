@@ -4,7 +4,7 @@
 
 
 ## Personalização
-## Texto seção "O que é"
+### Texto seção "O que é"
 1. Para adicionar o texto, vá na barra de administrador na página de sobre em Personalizar -> Texto descritivo do projeto
 
 2. Insira o texto referente à seção.
