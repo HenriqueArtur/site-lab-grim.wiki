@@ -7,7 +7,7 @@
 
 2. Insira o texto referente à seção.
 
-### Texto seção "O que é"
+### Texto seção "Como começou"
 1. Para adicionar o texto, vá na barra de administrador na página de sobre em Personalizar -> Texto de como começou
 
 2. Insira o texto referente à seção.
