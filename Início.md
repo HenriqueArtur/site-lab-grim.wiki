@@ -1,5 +1,5 @@
 ## Configurações iniciais
-Para as configurações iniciais do "Footer" deve ir em Painel -> Aparência -> Widgtes.
+Para as configurações iniciais da página "Inicio" deve ir em Painel -> Aparência -> Widgtes.
 1. Arraste o widget *".Lab Grim Home"* para a seção *"Home"*.
 2. Insira o nome da Logo (ex. Lab Grim Logo).
 3. Escolha um vídeo que irá ficar em loop como Background. **ATENÇÃO:** tamanho do arquivo máx *2mb*.
