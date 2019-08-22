@@ -22,3 +22,21 @@
     4. **Concluído:** Salve as alterações.
 
 ### Publicações
+
+1. Para adicionar cada publicação, vá em Painel -> Publicações -> Adicionar novo
+2. Insira o título na barra de título
+3. Escreva o corpo do texto na caixa de texto
+4. Para salvar, vá na caixa lateral e pressione o botão *Publicar*
+5. Caso queira excluir ou editar, clique novamente em publicações e clique em *Lixeira* para excluir a publicação desejada ou em *Editar* para editar a publicação
+
+## Desenvolvimento
+
+O arquivo referente a estrutura da página está em `LabGrim\page-producoes.php`.
+
+Os customizers utilizados estão em `Labgrim\customizers\customizer-producoes.php`
+
+O arquivo referente a folhas de estilo(CSS) estão em `LabGrim\scss\page-producoes.scss`.
+
+Os arquivos referentes ao JavaScript estão em `LabGrim\js\galeriaCarousel.js` e `LabGrim\js\publicacoesCarousel.js`. A importação dos arquivos para a página e criação do Custom Post Type fica em `LabGrim\functions.php`.
+
+###### *Responsável:* Gabriely Rodrigues
